@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portafolio de Ilustración | Ilustradora de Cuentos para Niños</title>
+  <meta name="description" content="Portafolio de ilustración infantil. Acuarelas mágicas que dan vida a cuentos llenos de amor, energía y creatividad para los más pequeños." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVEGACIÓN ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#inicio" class="nav-logo">
+        <span class="logo-icon">✦</span>
+        <span class="logo-text">Arte & Magia</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+        <li><a href="#cuento" class="nav-link">El Cuento</a></li>
+        <li><a href="#galeria" class="nav-link">Galería</a></li>
+        <li><a href="#tradicional" class="nav-link">Carboncillo</a></li>
+        <li><a href="#publicaciones" class="nav-link">Publicaciones</a></li>
+        <li><a href="#sobre-mi" class="nav-link">Sobre Mí</a></li>
+        <li><a href="#contacto" class="nav-link nav-cta">Contacto</a></li>
+      </ul>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg">
+      <div class="hero-orb hero-orb-1"></div>
+      <div class="hero-orb hero-orb-2"></div>
+      <div class="hero-orb hero-orb-3"></div>
+      <div class="floating-elements">
+        <span class="float-star" style="top:15%;left:8%;animation-delay:0s">✦</span>
+        <span class="float-star" style="top:70%;left:5%;animation-delay:1.2s">★</span>
+        <span class="float-star" style="top:25%;right:10%;animation-delay:0.7s">✦</span>
+        <span class="float-star" style="top:80%;right:7%;animation-delay:1.8s">✧</span>
+        <span class="float-star" style="top:45%;left:3%;animation-delay:2.3s">◆</span>
+      </div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">✦ Ilustración Infantil ✦</p>
+      <h1 class="hero-title">
+        Mundos que<br/>
+        <em>cobran vida</em><br/>
+        en acuarela
+      </h1>
+      <p class="hero-subtitle">
+        Ilustraciones mágicas que despiertan la imaginación, el amor y la creatividad en cada niño
+      </p>
+      <div class="hero-powers">
+        <span class="power-badge" id="badge-amor">💛 Amor</span>
+        <span class="power-badge" id="badge-med">🌿 Meditación</span>
+        <span class="power-badge" id="badge-ener">⚡ Energía</span>
+        <span class="power-badge" id="badge-mente">🔮 Mente</span>
+        <span class="power-badge" id="badge-crea">🎨 Creatividad</span>
+      </div>
+      <div class="hero-cta-group">
+        <a href="#cuento" class="btn btn-primary" id="hero-cta-primary">Ver el Cuento</a>
+        <a href="#galeria" class="btn btn-outline" id="hero-cta-secondary">Explorar Galería</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Desliza para descubrir</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ===== EL CUENTO ===== -->
+  <section class="book-section" id="cuento">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Mi Obra Más Reciente</p>
+        <h2 class="section-title">Cristofer y Lucía</h2>
+        <p class="section-subtitle-book">Descubriendo sus poderes</p>
+      </div>
+
+      <div class="book-showcase">
+        <div class="book-cover-wrap" id="book-cover-wrap">
+          <div class="book-3d" id="book-3d">
+            <div class="book-front">
+              <img src="images/portada.png" alt="Portada del cuento Cristofer y Lucía: Descubriendo sus poderes" class="book-img" id="cover-img" onerror="this.parentElement.classList.add('no-img')"/>
+              <div class="book-cover-placeholder">
+                <div class="book-placeholder-art">
+                  <span class="placeholder-icon">📖</span>
+                  <p>Cristofer y Lucía</p>
+                  <small>Descubriendo sus poderes</small>
+                </div>
+              </div>
+            </div>
+            <div class="book-spine"></div>
+          </div>
+        </div>
+
+        <div class="book-info">
+          <div class="book-description-card">
+            <div class="book-desc-icon">✨</div>
+            <h3>Sobre el Cuento</h3>
+            <p class="book-desc">
+              En un bosque lleno de misterio y color, Cristofer y Lucía emprenden una aventura extraordinaria donde descubren que dentro de ellos habita una magia muy especial. A través de encuentros con la naturaleza — ardillas curiosas, gallos valientes y serpientes sabias — aprenden que sus verdaderos poderes son el amor que los une, la calma de la meditación, la energía que los impulsa, el poder de su mente creativa y la creatividad que los hace únicos en el mundo.
+            </p>
+            <div class="book-powers-grid">
+              <div class="power-item" id="power-amor">
+                <div class="power-icon">💛</div>
+                <div class="power-label">Amor</div>
+              </div>
+              <div class="power-item" id="power-meditacion">
+                <div class="power-icon">🌿</div>
+                <div class="power-label">Meditación</div>
+              </div>
+              <div class="power-item" id="power-energia">
+                <div class="power-icon">⚡</div>
+                <div class="power-label">Energía</div>
+              </div>
+              <div class="power-item" id="power-mente">
+                <div class="power-icon">🔮</div>
+                <div class="power-label">Poder Mental</div>
+              </div>
+              <div class="power-item" id="power-creatividad">
+                <div class="power-icon">🎨</div>
+                <div class="power-label">Creatividad</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALERÍA ===== -->
+  <section class="gallery-section" id="galeria">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Ilustraciones</p>
+        <h2 class="section-title">Galería de Acuarelas</h2>
+        <p class="section-desc">Cada pincelada cuenta una historia. Explora las ilustraciones originales del cuento.</p>
+      </div>
+
+      <div class="gallery-filters" id="gallery-filters">
+        <button class="filter-btn active" data-filter="all" id="filter-all">Todas</button>
+        <button class="filter-btn" data-filter="personajes" id="filter-personajes">Personajes</button>
+        <button class="filter-btn" data-filter="animales" id="filter-animales">Animales</button>
+        <button class="filter-btn" data-filter="escenas" id="filter-escenas">Escenas</button>
+        <button class="filter-btn" data-filter="objetos" id="filter-objetos">Objetos</button>
+        <button class="filter-btn" data-filter="portada" id="filter-portada">Portada</button>
+      </div>
+
+      <div class="gallery-grid" id="gallery-grid">
+
+        <!-- PORTADA -->
+        <div class="gallery-item" data-category="portada" id="gallery-portada">
+          <div class="gallery-card">
+            <div class="gallery-img-wrap">
+              <img src="images/portada.png" alt="Portada del cuento Cristofer y Lucía: Descubriendo sus poderes" loading="lazy" onerror="handleImgError(this)"/>
+              <div class="gallery-overlay">
+                <button class="gallery-zoom" onclick="openLightbox('images/portada.png', 'Portada — Cristofer y Lucía')" aria-label="Ver imagen completa">
+                  <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="gallery-caption">
+              <span class="gallery-tag">Portada</span>
+              <p>Cristofer y Lucía</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- PERSONAJES CRISTOFER -->
+        <div class="gallery-item" data-category="personajes" id="gallery-cristofer">
+          <div class="gallery-card">
+            <div class="gallery-img-wrap">
+              <img src="images/cristofer.png" alt="Cristofer - personaje principal del cuento" loading="lazy" onerror="handleImgError(this)"/>
+              <div class="gallery-overlay">
+                <button class="gallery-zoom" onclick="openLightbox('images/cristofer.png', 'Cristofer')" aria-label="Ver imagen completa">
+                  <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="gallery-caption">
+              <span class="gallery-tag">Personajes</span>
+              <p>Cristofer</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- LUCIA -->
+        <div class="gallery-item" data-category="personajes" id="gallery-lucia">
+          <div class="gallery-card">
+            <div class="gallery-img-wrap">
+              <img src="images/lucia.png" alt="Lucía - personaje principal del cuento" loading="lazy" onerror="handleImgError(this)"/>
+              <div class="gallery-overlay">
+                <button class="gallery-zoom" onclick="openLightbox('images/lucia.png', 'Lucía')" aria-label="Ver imagen completa">
+                  <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="gallery-caption">
+              <span class="gallery-tag">Personajes</span>
+              <p>Lucía</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- DIBUJANDO -->
+        <div class="gallery-item" data-category="escenas" id="gallery-dibujando">
+          <div class="gallery-card">
+            <div class="gallery-img-wrap">
+              <img src="images/dibujando.png" alt="Personaje dibujando - el poder de la creatividad" loading="lazy" onerror="handleImgError(this)"/>
+              <div class="gallery-overlay">
+                <button class="gallery-zoom" onclick="openLightbox('images/dibujando.png', 'El arte de dibujar')" aria-label="Ver imagen completa">
+                  <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="gallery-caption">
+              <span class="gallery-tag">Escenas</span>
+              <p>El arte de dibujar</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- GRANJA / ANIMALES -->
+        <div class="gallery-item" data-category="animales" id="gallery-granja">
+          <div class="gallery-card">
+            <div class="gallery-img-wrap">
+              <img src="images/granja.png" alt="Escena de granja con animales en acuarela" loading="lazy" onerror="handleImgError(this)"/>
+              <div class="gallery-overlay">
+                <button class="gallery-zoom" onclick="openLightbox('images/granja.png', 'La granja mágica')" aria-label="Ver imagen completa">
+                  <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="gallery-caption">
+              <span class="gallery-tag">Animales</span>
+              <p>La granja mágica</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- LORO -->
+        <div class="gallery-item" data-category="animales" id="gallery-loro">
+          <div class="gallery-card">
+            <div class="gallery-img-wrap">
+              <img src="images/loro.png" alt="Loro colorido en acuarela" loading="lazy" onerror="handleImgError(this)"/>
+              <div class="gallery-overlay">
+                <button class="gallery-zoom" onclick="openLightbox('images/loro.png', 'El loro sabio')" aria-label="Ver imagen completa">
+                  <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="gallery-caption">
+              <span class="gallery-tag">Animales</span>
+              <p>El loro sabio</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- AVESTRUZ -->
+        <div class="gallery-item" data-category="animales" id="gallery-avestruz">
+          <div class="gallery-card">
+            <div class="gallery-img-wrap">
+              <img src="images/avestruz.png" alt="Avestruz curiosa en acuarela" loading="lazy" onerror="handleImgError(this)"/>
+              <div class="gallery-overlay">
+                <button class="gallery-zoom" onclick="openLightbox('images/avestruz.png', 'La avestruz curiosa')" aria-label="Ver imagen completa">
+                  <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="gallery-caption">
+              <span class="gallery-tag">Animales</span>
+              <p>La avestruz curiosa</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- ARDILLA 1 (escena del cuento) -->
+        <div class="gallery-item" data-category="animales" id="gallery-ardilla1">
+          <div class="gallery-card">
+            <div class="gallery-img-wrap">
+              <img src="images/escena-ardilla.png" alt="Ardilla curiosa del cuento en acuarela" loading="lazy" onerror="handleImgError(this)"/>
+              <div class="gallery-overlay">
+                <button class="gallery-zoom" onclick="openLightbox('images/escena-ardilla.png', 'La ardilla curiosa')" aria-label="Ver imagen completa">
+                  <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="gallery-caption">
+              <span class="gallery-tag">Animales</span>
+              <p>La ardilla curiosa</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- ARDILLA 2 -->
+        <div class="gallery-item" data-category="animales" id="gallery-ardilla2">
+          <div class="gallery-card">
+            <div class="gallery-img-wrap">
+              <img src="images/escena-ardilla-2.png" alt="Ardilla en el árbol en acuarela" loading="lazy" onerror="handleImgError(this)"/>
+              <div class="gallery-overlay">
+                <button class="gallery-zoom" onclick="openLightbox('images/escena-ardilla-2.png', 'La ardilla en el árbol')" aria-label="Ver imagen completa">
+                  <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="gallery-caption">
+              <span class="gallery-tag">Animales</span>
+              <p>La ardilla en el árbol</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- ABUELA -->
+        <div class="gallery-item" data-category="personajes" id="gallery-abuela">
+          <div class="gallery-card">
+            <div class="gallery-img-wrap">
+              <img src="images/abuela.png" alt="La abuela - personaje del cuento" loading="lazy" onerror="handleImgError(this)"/>
+              <div class="gallery-overlay">
+                <button class="gallery-zoom" onclick="openLightbox('images/abuela.png', 'La abuela sabia')" aria-label="Ver imagen completa">
+                  <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="gallery-caption">
+              <span class="gallery-tag">Personajes</span>
+              <p>La abuela sabia</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- PAPA -->
+        <div class="gallery-item" data-category="personajes" id="gallery-papa">
+          <div class="gallery-card">
+            <div class="gallery-img-wrap">
+              <img src="images/papa.png" alt="El papá - personaje del cuento" loading="lazy" onerror="handleImgError(this)"/>
+              <div class="gallery-overlay">
+                <button class="gallery-zoom" onclick="openLightbox('images/papa.png', 'El papá')" aria-label="Ver imagen completa">
+                  <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="gallery-caption">
+              <span class="gallery-tag">Personajes</span>
+              <p>El papá</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- ESCENA 1 -->
+        <div class="gallery-item" data-category="escenas" id="gallery-escena1">
+          <div class="gallery-card">
+            <div class="gallery-img-wrap">
+              <img src="images/escena-1.png" alt="Escena del cuento Cristofer y Lucía" loading="lazy" onerror="handleImgError(this)"/>
+              <div class="gallery-overlay">
+                <button class="gallery-zoom" onclick="openLightbox('images/escena-1.png', 'Escena del cuento')" aria-label="Ver imagen completa">
+                  <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="gallery-caption">
+              <span class="gallery-tag">Escenas</span>
+              <p>Aventura en el bosque</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- ESCENA 2 -->
+        <div class="gallery-item" data-category="escenas" id="gallery-escena2">
+          <div class="gallery-card">
+            <div class="gallery-img-wrap">
+              <img src="images/escena-2.png" alt="Escena del cuento - descubriendo poderes" loading="lazy" onerror="handleImgError(this)"/>
+              <div class="gallery-overlay">
+                <button class="gallery-zoom" onclick="openLightbox('images/escena-2.png', 'Descubriendo poderes')" aria-label="Ver imagen completa">
+                  <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="gallery-caption">
+              <span class="gallery-tag">Escenas</span>
+              <p>Descubriendo poderes</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- PROCESO -->
+        <div class="gallery-item" data-category="proceso" id="gallery-proceso">
+          <div class="gallery-card">
+            <div class="gallery-img-wrap">
+              <img src="images/proceso-acuarela.jpg" alt="Proceso de creación en acuarela" loading="lazy" onerror="handleImgError(this)"/>
+              <div class="gallery-overlay">
+                <button class="gallery-zoom" onclick="openLightbox('images/proceso-acuarela.jpg', 'Mi proceso de acuarela')" aria-label="Ver imagen completa">
+                  <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="gallery-caption">
+              <span class="gallery-tag">Proceso</span>
+              <p>Mi proceso en acuarela</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- AUDÍFONOS -->
+        <div class="gallery-item" data-category="objetos" id="gallery-audifonos">
+          <div class="gallery-card">
+            <div class="gallery-img-wrap">
+              <img src="images/audifonos.png" alt="Audífonos en acuarela" loading="eager" onerror="handleImgError(this)"/>
+              <div class="gallery-overlay">
+                <button class="gallery-zoom" onclick="openLightbox('images/audifonos.png', 'Audífonos')" aria-label="Ver imagen completa">
+                  <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="gallery-caption">
+              <span class="gallery-tag">Objetos</span>
+              <p>Audífonos</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- SERPIENTE -->
+        <div class="gallery-item" data-category="animales" id="gallery-serpiente">
+          <div class="gallery-card">
+            <div class="gallery-img-wrap">
+              <img src="images/serpiente.png" alt="Serpiente sabía en acuarela" loading="eager" onerror="handleImgError(this)"/>
+              <div class="gallery-overlay">
+                <button class="gallery-zoom" onclick="openLightbox('images/serpiente.png', 'La serpiente sabia')" aria-label="Ver imagen completa">
+                  <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="gallery-caption">
+              <span class="gallery-tag">Animales</span>
+              <p>La serpiente sabia</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- CERDITO -->
+        <div class="gallery-item" data-category="animales" id="gallery-cerdito">
+          <div class="gallery-card">
+            <div class="gallery-img-wrap">
+              <img src="images/cerdito.png" alt="Cerdito en acuarela" loading="eager" onerror="handleImgError(this)"/>
+              <div class="gallery-overlay">
+                <button class="gallery-zoom" onclick="openLightbox('images/cerdito.png', 'El cerdito alegre')" aria-label="Ver imagen completa">
+                  <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="gallery-caption">
+              <span class="gallery-tag">Animales</span>
+              <p>El cerdito alegre</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- NIÑO SORPRENDIDO -->
+        <div class="gallery-item" data-category="personajes" id="gallery-sorprendido">
+          <div class="gallery-card">
+            <div class="gallery-img-wrap">
+              <img src="images/sorprendido-dibujando.png" alt="Niño sorprendido dibujando" loading="eager" onerror="handleImgError(this)"/>
+              <div class="gallery-overlay">
+                <button class="gallery-zoom" onclick="openLightbox('images/sorprendido-dibujando.png', 'Dibujando con sorpresa')" aria-label="Ver imagen completa">
+                  <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="gallery-caption">
+              <span class="gallery-tag">Personajes</span>
+              <p>Dibujando con sorpresa</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- LUCIA FELIZ -->
+        <div class="gallery-item" data-category="personajes" id="gallery-lucia-feliz">
+          <div class="gallery-card">
+            <div class="gallery-img-wrap">
+              <img src="images/lucia-feliz.png" alt="Lucía feliz sonriendo" loading="eager" onerror="handleImgError(this)"/>
+              <div class="gallery-overlay">
+                <button class="gallery-zoom" onclick="openLightbox('images/lucia-feliz.png', 'Lucía feliz')" aria-label="Ver imagen completa">
+                  <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="gallery-caption">
+              <span class="gallery-tag">Personajes</span>
+              <p>Lucía feliz</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- DIENTE DE LEON -->
+        <div class="gallery-item" data-category="objetos" id="gallery-diente-leon">
+          <div class="gallery-card">
+            <div class="gallery-img-wrap">
+              <img src="images/diente-de-leon.jpg" alt="Diente de león en acuarela" loading="lazy" onerror="handleImgError(this)"/>
+              <div class="gallery-overlay">
+                <button class="gallery-zoom" onclick="openLightbox('images/diente-de-leon.jpg', 'Diente de león')" aria-label="Ver imagen completa">
+                  <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="gallery-caption">
+              <span class="gallery-tag">Objetos</span>
+              <p>Diente de león</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LÁPIZ Y CARBONCILLO ===== -->
+  <section class="gallery-section traditional-section" id="tradicional" style="background: linear-gradient(180deg, var(--white) 0%, #edf5ed 100%);">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Técnicas Tradicionales</p>
+        <h2 class="section-title">Lápiz y Carboncillo</h2>
+        <p class="section-desc">Exploración de luces, sombras y texturas a través del grafito y el carboncillo.</p>
+      </div>
+
+      <div class="gallery-grid traditional-grid">
+        
+        <!-- CARBONCILLO 1 -->
+        <div class="gallery-item">
+          <div class="gallery-card">
+            <div class="gallery-img-wrap">
+              <img src="images/carboncillo-1.jpg" alt="Retrato de mujer a lápiz" loading="lazy" onerror="handleImgError(this)"/>
+              <div class="gallery-overlay">
+                <button class="gallery-zoom" onclick="openLightbox('images/carboncillo-1.jpg', 'Retrato a lápiz')" aria-label="Ver imagen completa">
+                  <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="gallery-caption">
+              <span class="gallery-tag">Retrato</span>
+              <p>Mirada al viento</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARBONCILLO 2 -->
+        <div class="gallery-item">
+          <div class="gallery-card">
+            <div class="gallery-img-wrap">
+              <img src="images/carboncillo-2.jpg" alt="Elefante a carboncillo" loading="lazy" onerror="handleImgError(this)"/>
+              <div class="gallery-overlay">
+                <button class="gallery-zoom" onclick="openLightbox('images/carboncillo-2.jpg', 'Elefante a carboncillo')" aria-label="Ver imagen completa">
+                  <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="gallery-caption">
+              <span class="gallery-tag">Animales</span>
+              <p>Elefante de perfil</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARBONCILLO 3 -->
+        <div class="gallery-item">
+          <div class="gallery-card">
+            <div class="gallery-img-wrap">
+              <img src="images/carboncillo-3.jpg" alt="Niño con dientes de león" loading="lazy" onerror="handleImgError(this)"/>
+              <div class="gallery-overlay">
+                <button class="gallery-zoom" onclick="openLightbox('images/carboncillo-3.jpg', 'Niño y dientes de león')" aria-label="Ver imagen completa">
+                  <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="gallery-caption">
+              <span class="gallery-tag">Retrato</span>
+              <p>Pidiendo un deseo</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARBONCILLO 4 -->
+        <div class="gallery-item">
+          <div class="gallery-card">
+            <div class="gallery-img-wrap">
+              <img src="images/carboncillo-4.jpg" alt="Retrato de niño sonriente" loading="lazy" onerror="handleImgError(this)"/>
+              <div class="gallery-overlay">
+                <button class="gallery-zoom" onclick="openLightbox('images/carboncillo-4.jpg', 'Niño sonriente')" aria-label="Ver imagen completa">
+                  <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="gallery-caption">
+              <span class="gallery-tag">Retrato</span>
+              <p>Niño sonriente</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SOBRE MÍ ===== -->
+  <section class="about-section" id="sobre-mi">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="about-art-frame" id="about-art-frame">
+            <img src="images/perfil.jpg" alt="Estefanía Moncada Ramos - Ilustradora" class="profile-photo" loading="lazy"/>
+          </div>
+          <div class="about-stats">
+            <div class="stat-card" id="stat-ilustraciones">
+              <div class="stat-num">6+</div>
+              <div class="stat-label">Ilustraciones</div>
+            </div>
+            <div class="stat-card" id="stat-cuento">
+              <div class="stat-num">1</div>
+              <div class="stat-label">Cuento publicado</div>
+            </div>
+            <div class="stat-card" id="stat-tecnica">
+              <div class="stat-num">💧</div>
+              <div class="stat-label">Acuarela</div>
+            </div>
+          </div>
+        </div>
+        <div class="about-content">
+          <p class="section-eyebrow">Sobre Mí</p>
+          <h2 class="about-title">Ilustradora de<br/><em>cuentos mágicos</em></h2>
+          <p class="about-text">
+            Soy ilustradora especializada en cuentos infantiles, apasionada por crear mundos llenos de color, emoción y magia a través de la acuarela. Mi trabajo busca inspirar a los más pequeños a conectarse con sus emociones, descubrir su creatividad y comprender que tienen dentro de ellos poderes extraordinarios.
+          </p>
+          <p class="about-text">
+            Mi primer cuento, <strong>Cristofer y Lucía: Descubriendo sus poderes</strong>, nació del deseo de enseñar a los niños que el amor, la meditación, la energía, el poder de su mente y la creatividad son superpoderes reales que todos llevamos dentro.
+          </p>
+          <div class="about-skills">
+            <div class="skill-tag" id="skill-acuarela">🖌️ Acuarela</div>
+            <div class="skill-tag" id="skill-infantil">📚 Ilustración Infantil</div>
+            <div class="skill-tag" id="skill-personajes">✏️ Diseño de Personajes</div>
+            <div class="skill-tag" id="skill-naturaleza">🌿 Arte de Naturaleza</div>
+            <div class="skill-tag" id="skill-editorial">📖 Ilustración Editorial</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PUBLICACIONES ===== -->
+  <section class="publications-section" id="publicaciones">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Proyectos Editoriales</p>
+        <h2 class="section-title">Portadas de libros</h2>
+        <p class="section-desc">Diseño e ilustración de portadas para proyectos editoriales propios y de otros autores.</p>
+      </div>
+
+      <div class="publications-grid">
+
+        <div class="pub-card" id="pub-cristofer">
+          <div class="pub-book-wrap">
+            <div class="pub-book">
+              <img src="images/libro-cristofer-lucia.png" alt="Portada: Cristofer y Lucía — Descubriendo sus poderes" loading="eager" onerror="handleImgError(this)"/>
+            </div>
+            <div class="pub-book-shadow"></div>
+          </div>
+          <div class="pub-info">
+            <span class="pub-tag">Cuento infantil</span>
+            <h3 class="pub-title">Cristofer y Lucía</h3>
+            <p class="pub-subtitle">Descubriendo sus poderes · Tomo I</p>
+            <p class="pub-author">Estefanía Moncada Ramos</p>
+          </div>
+        </div>
+
+        <div class="pub-card" id="pub-asisoy">
+          <div class="pub-book-wrap">
+            <div class="pub-book">
+              <img src="images/libro-asi-soy-asi-aprendo.png" alt="Portada: Así soy, así aprendo" loading="eager" onerror="handleImgError(this)"/>
+            </div>
+            <div class="pub-book-shadow"></div>
+          </div>
+          <div class="pub-info">
+            <span class="pub-tag">Guía docente</span>
+            <h3 class="pub-title">Así soy, así aprendo</h3>
+            <p class="pub-subtitle">Registro y guía sobre la bitácora del estudiante</p>
+            <p class="pub-author">Maríajosé Bautista</p>
+          </div>
+        </div>
+
+        <div class="pub-card" id="pub-auroras">
+          <div class="pub-book-wrap">
+            <div class="pub-book">
+              <img src="images/libro-infinidad-auroras.png" alt="Portada: La infinidad de las Auroras" loading="eager" onerror="handleImgError(this)"/>
+            </div>
+            <div class="pub-book-shadow"></div>
+          </div>
+          <div class="pub-info">
+            <span class="pub-tag">Literatura</span>
+            <h3 class="pub-title">La infinidad de las Auroras</h3>
+            <p class="pub-subtitle">Colección El maestro anónimo</p>
+            <p class="pub-author">El maestro anónimo</p>
+          </div>
+        </div>
+
+        <div class="pub-card" id="pub-esperanza">
+          <div class="pub-book-wrap">
+            <div class="pub-book">
+              <img src="images/libro-esperanza.png" alt="Portada: Esperanza" loading="eager" onerror="handleImgError(this)"/>
+            </div>
+            <div class="pub-book-shadow"></div>
+          </div>
+          <div class="pub-info">
+            <span class="pub-tag">Literatura</span>
+            <h3 class="pub-title">Esperanza</h3>
+            <p class="pub-subtitle">Colección El maestro anónimo</p>
+            <p class="pub-author">El maestro anónimo</p>
+          </div>
+        </div>
+
+        <div class="pub-card" id="pub-sublimelflor">
+          <div class="pub-book-wrap">
+            <div class="pub-book">
+              <img src="images/libro-sublime-flor.png" alt="Portada: Sublime Flor" loading="eager" onerror="handleImgError(this)"/>
+            </div>
+            <div class="pub-book-shadow"></div>
+          </div>
+          <div class="pub-info">
+            <span class="pub-tag">Literatura</span>
+            <h3 class="pub-title">Sublime Flor</h3>
+            <p class="pub-subtitle">Colección El maestro anónimo</p>
+            <p class="pub-author">El maestro anónimo</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROCESO ===== -->
+  <section class="process-section" id="proceso">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Mi Proceso</p>
+        <h2 class="section-title">De la idea al papel</h2>
+      </div>
+      <div class="process-steps">
+        <div class="process-step" id="step-1">
+          <div class="step-number">01</div>
+          <div class="step-icon">💡</div>
+          <h3>Inspiración</h3>
+          <p>Cada cuento nace de una emoción, una historia que quiero contar al mundo infantil.</p>
+        </div>
+        <div class="process-connector"></div>
+        <div class="process-step" id="step-2">
+          <div class="step-number">02</div>
+          <div class="step-icon">✏️</div>
+          <h3>Boceto</h3>
+          <p>Doy vida a los personajes y escenas con bocetos que capturan su esencia y personalidad.</p>
+        </div>
+        <div class="process-connector"></div>
+        <div class="process-step" id="step-3">
+          <div class="step-number">03</div>
+          <div class="step-icon">💧</div>
+          <h3>Acuarela</h3>
+          <p>El agua y el pigmento danzan juntos para crear atmósferas únicas y vibrantes.</p>
+        </div>
+        <div class="process-connector"></div>
+        <div class="process-step" id="step-4">
+          <div class="step-number">04</div>
+          <div class="step-icon">✨</div>
+          <h3>Magia final</h3>
+          <p>Los detalles finales transforman cada ilustración en una ventana a un mundo mágico.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACTO ===== -->
+  <section class="contact-section" id="contacto">
+    <div class="container">
+      <div class="contact-card" id="contact-card">
+        <div class="contact-bg-decoration"></div>
+        <div class="contact-content">
+          <p class="section-eyebrow">¿Tienes un proyecto?</p>
+          <h2 class="contact-title">Creemos algo<br/><em>mágico juntos</em></h2>
+          <p class="contact-desc">
+            Si buscas ilustraciones únicas para tu cuento, proyecto editorial o cualquier historia que quieras contar, me encantaría escucharte.
+          </p>
+          <div class="contact-methods">
+            <a href="mailto:estefaniamramos7@gmail.com" class="contact-method" id="contact-email">
+              <div class="contact-method-icon">✉️</div>
+              <div class="contact-method-info">
+                <span class="contact-method-label">Email</span>
+                <span class="contact-method-value">estefaniamramos7@gmail.com</span>
+              </div>
+            </a>
+            <a href="https://instagram.com/artistadivergente" target="_blank" class="contact-method" id="contact-instagram">
+              <div class="contact-method-icon">📸</div>
+              <div class="contact-method-info">
+                <span class="contact-method-label">Instagram</span>
+                <span class="contact-method-value">@artistadivergente</span>
+              </div>
+            </a>
+          </div>
+          <a href="mailto:estefaniamramos7@gmail.com" class="btn btn-primary btn-large" id="contact-cta">Escribir un mensaje ✦</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">
+          <span class="logo-icon">✦</span>
+          <span>Arte & Magia</span>
+        </div>
+        <p class="footer-tagline">Ilustraciones que despiertan la magia interior de cada niño</p>
+        <p class="footer-copy">© 2026 · Hecho con 💛 y acuarela</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== LIGHTBOX ===== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Imagen ampliada">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Cerrar">✕</button>
+    <div class="lightbox-content">
+      <img class="lightbox-img" id="lightbox-img" src="" alt="" />
+      <p class="lightbox-caption" id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
